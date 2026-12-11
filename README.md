@@ -6,7 +6,7 @@ A student engineering project focused on the design, fabrication, assembly, and 
 
 The arm is built from more than 20 3D-printed components. This repository documents the mechanical design, MATLAB trajectory analysis, workspace study, motion planning, electronics, control implementation, and testing as the project develops.
 
-> **Project status:** Prototype / development in progress. The CAD files and MATLAB source files are pending.
+> **Project status:** Prototype / development in progress. A 2D DXF drawing and initial MATLAB plots are available; MATLAB source files and 3D assembly models are pending.
 
 ## Objectives
 
@@ -20,11 +20,29 @@ The arm is built from more than 20 3D-printed components. This repository docume
 
 ## Simulation Results
 
-Initial MATLAB plots have been shared for:
-- Base and shoulder joint trajectories.
-- Base and shoulder angular velocities.
-- Theoretical reachable workspace.
-- Cubic-trajectory robotic-arm animation.
+### Joint trajectories
+Base: 90°–120°; shoulder: 0°–20°. Linear and cubic profiles span 15 seconds.
+
+![Joint trajectories](simulation/results/joint_trajectories.webp)
+
+### Angular velocity
+The cubic profile ramps smoothly compared with the abrupt stepwise profile.
+
+![Joint angular velocity](simulation/results/joint_angular_velocity.webp)
+
+### Theoretical reachable workspace
+The plotted planar workspace has an approximate radius of 0.2 m.
+
+![Reachable workspace](simulation/results/reachable_workspace.webp)
+
+### Cubic trajectory animation
+Final snapshot at 15 seconds.
+
+![Cubic trajectory](simulation/results/cubic_trajectory.webp)
+
+## CAD Design
+
+[Download the 2D DXF drawing](CAD/robotic_arm_design.dxf). A complete 3D assembly model is not yet available.
 
 A qualitative description of the visible results is available in [MATLAB Simulation Results](documentation/matlab-simulation-results.md). These are simulation results, not yet physical test measurements.
 
@@ -32,11 +50,16 @@ A qualitative description of the visible results is available in [MATLAB Simulat
 
 ```text
 robotic-arm-development/
-├── CAD/              # Mechanical models and exported CAD files
-├── firmware/         # Microcontroller and motion-control code
-├── electronics/      # Wiring diagrams, schematics, and component notes
-├── documentation/    # Design notes, simulation results, and test reports
-├── media/            # Project photographs and demonstration videos
+├── CAD/
+│   └── robotic_arm_design.dxf
+├── simulation/
+│   └── results/
+│       ├── joint_trajectories.webp
+│       ├── joint_angular_velocity.webp
+│       ├── reachable_workspace.webp
+│       └── cubic_trajectory.webp
+├── documentation/
+│   └── matlab-simulation-results.md
 └── README.md
 ```
 
@@ -46,7 +69,8 @@ robotic-arm-development/
 - [x] 3D-printed mechanical components (20+ parts)
 - [x] Initial MATLAB trajectory and workspace plots
 - [ ] Add MATLAB source files and numerical data
-- [ ] Add CAD models and assembly documentation
+- [x] Add 2D DXF drawing
+- [ ] Add 3D CAD models and assembly documentation
 - [ ] Complete mechanical assembly and validation
 - [ ] Finalize actuator and controller integration
 - [ ] Develop and test motion-control firmware
@@ -59,7 +83,7 @@ The exact actuator models, controller, power supply, end-effector, link dimensio
 
 ## Getting Started
 
-The repository currently contains project documentation. CAD files, source code, wiring diagrams, and test data will be added as they become available.
+Explore the DXF drawing and simulation plots above. MATLAB source code, wiring diagrams, and physical test data will be added as they become available.
 
 ## Contributions
 

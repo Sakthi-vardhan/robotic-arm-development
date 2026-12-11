@@ -16,6 +16,8 @@ The visible joint-position plots cover:
 
 The stepwise profile reaches its target much earlier than the other two profiles. The linear profile changes at a near-constant rate, while the cubic profile follows a smooth curved progression between the displayed endpoints.
 
+![Joint trajectories](../simulation/results/joint_trajectories.webp)
+
 ## 2. Joint angular velocity
 
 The angular-velocity plots show the same three profile types:
@@ -25,6 +27,8 @@ The angular-velocity plots show the same three profile types:
 - The cubic curve ramps up and down smoothly in the displayed plots.
 
 These plots suggest that the cubic profile provides smoother motion than the abrupt stepwise profile. Confirming peak velocity and acceleration requires the underlying MATLAB data.
+
+![Joint angular velocity](../simulation/results/joint_angular_velocity.webp)
 
 ## 3. Theoretical reachable workspace
 
@@ -36,9 +40,13 @@ The displayed workspace plot shows a roughly circular, densely sampled region ce
 
 This is a theoretical plotted workspace, not a measured physical reach test.
 
+![Reachable workspace](../simulation/results/reachable_workspace.webp)
+
 ## 4. Cubic-trajectory animation
 
 The animation screenshot shows a two-link arm configuration and a red end-effector path labelled **Cubic Trajectory - Time: 15.00 s**. The plotted arm moves from a position near the origin through an intermediate configuration toward the upper-left region of the displayed coordinate frame.
+
+![Cubic trajectory](../simulation/results/cubic_trajectory.webp)
 
 ## 5. Additional analyses shown in MATLAB figure tabs
 
@@ -57,7 +65,7 @@ To make this section reproducible and technically complete, add:
 - The model/Simulink file, if applicable.
 - Joint/link parameters and units.
 - Exported numerical data or workspace variables.
-- CAD files and actual assembly photographs.
+- 3D CAD assembly models and actual assembly photographs. A [2D DXF drawing](../CAD/robotic_arm_design.dxf) is available.
 
 ## Interpretation note
 
