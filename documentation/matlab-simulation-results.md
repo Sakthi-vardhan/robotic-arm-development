@@ -65,7 +65,7 @@ To make this section reproducible and technically complete, add:
 - The model/Simulink file, if applicable.
 - Joint/link parameters and units.
 - Exported numerical data or workspace variables.
-- 3D CAD assembly models and actual assembly photographs. A [2D DXF drawing](../CAD/robotic_arm_design.dxf) is available.
+- 3D CAD assembly models and actual assembly photographs. A [2D DXF drawing](../CAD/robotic_arm_design.dxf) and an [approximate reconstructed STEP model](../CAD/robotic_arm_approximate.step) are available; a dimensionally verified assembly is still pending.
 
 ## Interpretation note
 

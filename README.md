@@ -6,7 +6,7 @@ A student engineering project focused on the design, fabrication, assembly, and 
 
 The arm is built from more than 20 3D-printed components. This repository documents the mechanical design, MATLAB trajectory analysis, workspace study, motion planning, electronics, control implementation, and testing as the project develops.
 
-> **Project status:** Prototype / development in progress. A 2D DXF drawing and initial MATLAB plots are available; MATLAB source files and 3D assembly models are pending.
+> **Project status:** Prototype / development in progress. A 2D DXF drawing, approximate reconstructed 3D STEP model, and initial MATLAB plots are available. MATLAB source files and dimensionally verified assembly models are pending.
 
 ## Objectives
 
@@ -42,7 +42,10 @@ Final snapshot at 15 seconds.
 
 ## CAD Design
 
-[Download the 2D DXF drawing](CAD/robotic_arm_design.dxf). A complete 3D assembly model is not yet available.
+- [2D DXF drawing](CAD/robotic_arm_design.dxf)
+- [Reconstructed 3D STEP model](CAD/robotic_arm_approximate.step)
+
+The STEP model is a photograph-based reconstruction with approximate dimensions, intended for CAD visualization. It can be imported into STEP-compatible CAD software such as FreeCAD, SolidWorks or Fusion. It is not an original dimensionally verified assembly or a manufacturing-ready design; mechanical fit and interference have not been validated.
 
 A qualitative description of the visible results is available in [MATLAB Simulation Results](documentation/matlab-simulation-results.md). These are simulation results, not yet physical test measurements.
 
@@ -51,7 +54,8 @@ A qualitative description of the visible results is available in [MATLAB Simulat
 ```text
 robotic-arm-development/
 ├── CAD/
-│   └── robotic_arm_design.dxf
+│   ├── robotic_arm_design.dxf
+│   └── robotic_arm_approximate.step
 ├── simulation/
 │   └── results/
 │       ├── joint_trajectories.webp
@@ -70,7 +74,8 @@ robotic-arm-development/
 - [x] Initial MATLAB trajectory and workspace plots
 - [ ] Add MATLAB source files and numerical data
 - [x] Add 2D DXF drawing
-- [ ] Add 3D CAD models and assembly documentation
+- [x] Add approximate reconstructed 3D STEP model
+- [ ] Add dimensionally verified CAD models and assembly documentation
 - [ ] Complete mechanical assembly and validation
 - [ ] Finalize actuator and controller integration
 - [ ] Develop and test motion-control firmware
@@ -83,7 +88,7 @@ The exact actuator models, controller, power supply, end-effector, link dimensio
 
 ## Getting Started
 
-Explore the DXF drawing and simulation plots above. MATLAB source code, wiring diagrams, and physical test data will be added as they become available.
+Explore the DXF drawing, import the STEP model into compatible CAD software, and review the simulation plots above. MATLAB source code, wiring diagrams, and physical test data will be added as they become available.
 
 ## Contributions
 
